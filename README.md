@@ -1,4 +1,4 @@
-\# BiNNet — Smart Waste Management System
+\ BiNNet — Smart Waste Management System
 
 
 
